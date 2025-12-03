@@ -17,11 +17,11 @@ async def main():
         {
             "math":{
                 "command":sys.executable,
-                "args":[math_script], #Ensure correct absolute path
+                "args":[math_script], # absolute path
                 "transport":"stdio",
             },
             "weather":{
-                "url":"http://127.0.0.1:8000/sse", # Ensure server is running here
+                "url":"http://127.0.0.1:8000/sse", # server is running here
                 "transport":"sse",
             }
         }
